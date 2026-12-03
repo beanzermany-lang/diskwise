@@ -1,6 +1,6 @@
 {
   "name": "diskwise",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Fast, beautiful, open-source disk usage analyzer and safe cleaner",
   "type": "module",
   "scripts": {
